@@ -1,0 +1,10 @@
+Test-NetConnection -ComputerName 10.114.106.127 -Port 1050
+
+cd C:\Projects\DS Project\Taskhive Client
+
+Client side
+Compiling *.java
+javac -cp .;lib/mysql-connector-java-8.0.29.jar client/*.java taskhive/*.java
+
+Run TaskClient
+java -cp .;lib/mysql-connector-java-8.0.29.jar client.Main -ORBInitialHost 10.114.106.127 -ORBInitialPort 1050 

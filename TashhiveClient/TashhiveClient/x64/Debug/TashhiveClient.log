@@ -1,0 +1,6 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.10.2
+  LoginWindow.cpp
+C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\LoginWindow.cpp(144,36): warning C4101: 'e': unreferenced local variable
+C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\LoginWindow.cpp(201,36): warning C4101: 'e': unreferenced local variable
+  TashhiveClient.vcxproj -> C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\x64\Debug\TashhiveClient.exe

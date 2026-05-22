@@ -1,0 +1,497 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2026-03-01 05:37:04",
+  "files": {
+    "C:\\Projects\\DS Project\\Taskhive C++ Client\\TashhiveClient\\TashhiveClient\\TashhiveClient.vcxproj": {
+      "before": "7Vltb9s2EO7nAfsNE4QWiVFEcmI3axvZRSt3QVA3Ceq0+WLAoCXa5iKJAkknztb9sP27HUVSL36JbWRNiyJBYFvHO748PD53PP3725Mn3ptZHFnXmHFCk5a979RtCycBDUkybtlTMdp7ab9p//qLd87onzgQVgeP0DQSF4iNseAt+92URKFtQS8JPE2ESF+7Lg8mOEbciUnAKKcj4QQ0dkN8jSOaYubGfCjN3IN6vWFD75blnQgcHzM6Ta0uGuKoZesBfZqMyHjKkIAJcqUM6starZMkiKYhbtkdPJyOv16SpHFgLMCm0lU70/HcqlBORf555xESI8ridtaJ5+bPSgMECo9l5msm9wlHGHG8Znpa63tMUKE3O2zeFzvo4psgd9fUNsZty8l5bu6hymHBAcCVxW3FaY8jOkRR4aZffO0nX9QJa+//7tQ9d0GsveoDvr2hLFROJy0914i0hu7ueErC9t8v0egVCg5He68aQ7TXPBzCr+aLw73hfhOFTdR4gfaDf3JXzWx0N58oFacoxjxFAW5fID6ZkGvsRwQnwnOrrdoEDkJIb7g6+OY45Muqy2XdqSK7yeZSoKZPfpxSJiy9spb9dPeLr+nlHIlJrf8xZxE/TR1NQE4K+HPbcpftBpzKkEjCaNk7T3crZ7T29emumX1tp9XaKXHFjm3Ip2JijkGVQC5uU9x+m6YRCTJumjupWbOG7jPH2ShdMmSIEczbgk2x5y7KtYGZ4AWlEceifb3fbBQnyUi1sj9BDAUCsx5ofk4IkDf0XZGuxB5AL7bD2ga2Cos9HHAjOF3/G3KXExphgGDMUHyWChKTv7Kt1Nuzsvm7Ap+z88OB/vN4K5D+w8H2s/jqyXYEXSVmZVwJku9nAicy3wTCEpBn6nAJETYbKNMth4aKcQ/YDoeKkjezMBzXm2DIWO2tWK4SHLI5QRBbxAOInMmg2SFsPlyVoo0zBTUTt0pci2eEC74LkWrrfnZqecjq0gBFEI86SCATP/LwuBG09wFqLhw8QpXfWVYkHBkTPcK0GibjUT8fUOacVXhNHv2PSF6X80MrLxyQ7ZIkS2WVdok2tstsjav5kU/jlERYC4DPLhFLgIa78nrezj4h2awIVcIDqr1O15/g4EpnSPljrnDOMPB/gDmnrJg7b1+enDYOjgad9+8+Hx8N/LPT3ln3/dGz3RX6NXlTWN5TPpTM0eGGjpIAf4SUV09pXqpzNXd+3V6XJFcFBr3psHfLAfA2dMAhLfTcQpQPeYwTDJUIlc2fqOHlNUOPvbLZTCIfU90mC4DKMe+eu27OTVa42CnuLvfa9z+mSSAXmnmHXAX4i1700qYcsZNEMALBPjBq5u6zpCE3yt1KJZ75Y66wyjeUl50+epny7G/oZaVbyHdmlnlOGQwyLxgMjgaD2ctD+a0E8Hl60arP6s16/eGYB0jzbaiKESjSBUpIE6GUSrNKgP+6T+OEnH16Z773mk7DafaJKmYerVMwZs3NNMWEYRRKXQhDsqLL+52eKb70oRJ0JStBlv/8uaXKQf0xTjz3zjUYevsBOLYCt6q33G4Ed0SGfekuN7JoXF7vkk5yHipQ6eAUJyFUzmV1R5acGDaGpZYa+N1ym9qR9AK1Oc3mgInQgRllQnCNqqBzmyCorFeFPoRAuE/xQuqf9SoPC2Y3/GDQOMjGifkNp8FV9huF1yglqqEMRGWJZssfMqJVMsF5X9sujzHR6AePZ4P5UPZIbqt4MqPBR3JbHkt+NHKb57b8ucRRuazMbJlQE5v5PW/zkLRW5O3AP76J78WLSMfpwz9E0Cyy9jC7JgF2JhNzx1tnJW+Fm1p16Zgk6hWMs2YAGeZVdIfbjsAzURionLFYV/FidiHPW7PM3gcnCCoL1TfPZXalhW5gV15qkKZ3DxIjkjhrtRYhKZksgrJdSVSot+VmnrqCqG70+nV3XhTVr76WVzjzl3nt/wA=",
+      "after": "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"
+    },
+    "C:\\Projects\\DS Project\\Taskhive C++ Client\\TashhiveClient\\TashhiveClient\\TashhiveClient.vcxproj.user": {
+      "before": "1ZJNSwMxEIaLR8H/EEJh24Ob9QMR2d0iK3rxUET04iVNZreRJLPko1bojze70kM9CZ48ZuadZ+aBvB1NJuViazTZgPMKbUXP8oISsAKlsl1FY2hPr+miPjkulw7fQQTyjKj9yz7fROfABkoSxfqKrkPobxjzYg2G+9wo4dBjG3KBhknYgMYeHDN+FZWW7LwoLmiiEzLwUyd8PjiMPWnQShXGk7LpLL1a1UXHh8p8N50tNQ8tOjPPqip7Ag3cw257dZl9wxLuEQXXd7CKXQeuQWO4lbeuiyZd68eNKcR+ldpT7jXfoKtflZX44Q9GS/YjNCqxA6e/ao4b/oFkOWgPX6X+Ag==",
+      "after": "zZJNS8QwEIYXj4L/IYSF7h5s6gci0naRil48FBE9Z9NpN5JkSj7qCvvjTbvsYT148eJxMjPPvA+kPpnN8tVWKzKAdRJNQS/SjBIwAhtpuoIG357f0lV5dprXFj9AePKKqNzbYb4K1oLxlESKcQXdeN/fMebEBjR3qZbCosPWpwI1a2AAhT1Ypt06SNWwyyy7opFOyMiPHf/1ZDH0pELTSD9FSuaLWLWyC5aPL8vdfFEr7lu0epkURfICCriD3fbmOtnDIu4ZBVcPsA5dB7ZCrblp7m0XdEzrypz93h8TRchh/1HxAW35Lk2Dn+5oNWc/hiYZdmTzV8Hpwr/Wy0fh8XuU3w=="
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2026-03-01 05:37:04</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj.user?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Converting custom build steps to Qt/MSBuild items]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightCoral"><![CDATA[<AdditionalIncludeDirectories>C:\omniORB\omniORB-4]]></Span><Span><![CDATA[.3.4\include;C:\omniORB\omniORB-4.3.4\include\omniORB4;C:\omniORB\omniORB-4.3.4\include\omnithread;C:\Projects\DS Project\Taskhive C++ Client\gen</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightGreen"><![CDATA[<AdditionalIncludeDirectories>GeneratedFiles\$(ConfigurationName);GeneratedFiles;C:\omniORB\omniORB-4]]></Span><Span><![CDATA[.3.4\include;C:\omniORB\omniORB-4.3.4\include\omniORB4;C:\omniORB\omniORB-4.3.4\include\omnithread;C:\Projects\DS Project\Taskhive C++ Client\gen</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightCoral"><![CDATA[<AdditionalIncludeDirectories>C:\omniORB\omniORB-4]]></Span><Span><![CDATA[.3.4\include;C:\omniORB\omniORB-4.3.4\include\omniORB4;C:\omniORB\omniORB-4.3.4\include\omnithread;C:\Projects\DS Project\Taskhive C++ Client\gen</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightGreen"><![CDATA[<AdditionalIncludeDirectories>GeneratedFiles\$(ConfigurationName);GeneratedFiles;C:\omniORB\omniORB-4]]></Span><Span><![CDATA[.3.4\include;C:\omniORB\omniORB-4.3.4\include\omniORB4;C:\omniORB\omniORB-4.3.4\include\omnithread;C:\Projects\DS Project\Taskhive C++ Client\gen</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Projects\DS Project\Taskhive C++ Client\TashhiveClient\TashhiveClient\TashhiveClient.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--me/hkyIija2B20pnqtVc7rIOfO6czydzxOS5vLeB0Ik=-->

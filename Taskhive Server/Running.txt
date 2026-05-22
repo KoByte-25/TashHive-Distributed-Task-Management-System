@@ -1,0 +1,24 @@
+cd C:\Projects\DS Project\Taskhive
+
+Server Side
+Compiling *.idl
+
+idlj -fall idl\UserService.idl
+idlj -fall idl\TaskService.idl
+
+Compiling *.java
+javac -cp .;lib/mysql-connector-java-8.0.29.jar server/*.java taskhive/*.java
+
+Start CORBA Naming 
+orbd -ORBInitialPort 1050 -ORBInitialHost 10.114.106.203
+//keep the cmd window open
+
+Run TaskServer in another CMD window
+java -DORBInitialHost=10.114.106.203 -DORBInitialPort=1050 -cp .;lib/mysql-connector-java-8.0.29.jar server.TaskServer
+
+Client side
+Compiling *.java
+javac -cp .;lib/mysql-connector-java-8.0.29.jar client/*.java taskhive/*.java
+
+Run TaskClient
+java -cp .;lib/mysql-connector-java-8.0.29.jar client.Main -ORBInitialHost 10.114.106.203 -ORBInitialPort 1050 

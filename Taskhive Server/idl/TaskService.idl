@@ -1,0 +1,30 @@
+module taskhive {
+
+    struct Task {
+        long long id;             // maps to tid in DB
+        string title;             // task title
+        string description;
+        string status;
+        long long assignedUserId; // user_id
+        long long priority;       // INT in DB
+    };
+
+    typedef sequence<Task> TaskSeq;
+
+    interface TaskService {
+        // Create a new task
+        long long createTask(in string title, in string description, in string status, in long long userId, in long long priority);
+
+        // Get task by ID
+        Task getTask(in long long id);
+
+        // Get all tasks for specific user
+        TaskSeq getAllTasks(in long long userId);
+
+        // Update existing task (details only)
+        void updateTask(in Task task);
+
+        // Delete task by ID
+        void deleteTask(in long long id);
+    };
+};

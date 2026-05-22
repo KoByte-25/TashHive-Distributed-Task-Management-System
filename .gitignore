@@ -1,0 +1,6 @@
+# Ignore Visual Studio cache
+ipch/
+*.ipch
+# Ignore Python cache
+__pycache__/
+*.pyc

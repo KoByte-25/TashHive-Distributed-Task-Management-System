@@ -1,0 +1,26 @@
+module taskhive {
+
+    struct User {
+        long long id;           // maps to uid in DB
+        string username;
+        string password;
+        string email;
+    };
+
+    typedef sequence<User> UserSeq;
+
+    interface UserService {
+        // Register new user
+        User registerUser(in string email, in string password);
+
+        // Login
+        User loginUser(in string username, in string password);
+
+        // Logout
+        void logout(in long userId);
+
+        // Active users
+        long getActiveUserCount();
+        UserSeq getActiveUsers();
+    };
+};
